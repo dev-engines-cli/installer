@@ -34,6 +34,10 @@
     "memfs": "^4.80.1",
     "vitest": "^5.1.2"
   },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dev-engines-cli/installer.git"
+  },
   "allowScripts": {
     "bun@1.4.5": true,
     "unrs-resolver@1.11.1": true
