@@ -34,10 +34,10 @@ describe('Installer state', () => {
       expect(state.cwd)
         .toEqual(process.cwd());
 
-      expect((
+      expect(
         state.devEnginesCliManifestPath.endsWith('/.devEngines/package.json') ||
         state.devEnginesCliManifestPath.endsWith('\\.devEngines\\package.json')
-      ))
+      )
         .toEqual(true);
 
       expect(state.dotDevEnginesPath.endsWith('.devEngines'))
