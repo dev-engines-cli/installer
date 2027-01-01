@@ -13,4 +13,5 @@
  * @property {string}  existingVersion            The installed devEngines version number
  */
 
+/* eslint-disable-next-line import-x/no-unused-modules */
 export const types = {};
